@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="962" viewBox="0 0 1000 962" role="img" aria-labelledby="analytics-title analytics-desc">
 <title id="analytics-title">Samiullah Darwish — Public GitHub analytics</title>
-<desc id="analytics-desc">samiullahdarwish89-cmd: 5 public repositories, 15 public contributions, 4 active days from January 1, 2026 through 2026-12-12 UTC. Charts show actual weekly contributions, public code language bytes, weekday contributions and contribution types. Private repositories are excluded.</desc>
+<desc id="analytics-desc">samiullahdarwish89-cmd: 5 public repositories, 15 public contributions, 4 active days from January 1, 2026 through 2026-12-13 UTC. Charts show actual weekly contributions, public code language bytes, weekday contributions and contribution types. Private repositories are excluded.</desc>
 <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#121b30"/><stop offset="1" stop-color="#17172f"/></linearGradient><linearGradient id="hero" x2="1" y2="1"><stop stop-color="#18233c"/><stop offset="1" stop-color="#1a1837"/></linearGradient><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#72e0df"/><stop offset="1" stop-color="#aa8bf5"/></linearGradient></defs>
 <g font-family="Arial,Helvetica,sans-serif">
 <rect x="1" y="1" width="998" height="330" rx="20" fill="url(#hero)" stroke="#8c9ac2" stroke-opacity="0.22"/>
 <text x="32" y="36" font-size="12" fill="#9ecedc" font-weight="600" text-anchor="start" letter-spacing="2">GITHUB / ANALYTICS</text>
 <text x="32" y="78" font-size="34" fill="#eef2ff" font-weight="600" text-anchor="start" letter-spacing="0">Samiullah Darwish</text>
-<text x="968" y="36" font-size="12" fill="#a4b1ce" font-weight="400" text-anchor="end" letter-spacing="0">Updated 2026-12-12 · UTC</text>
+<text x="968" y="36" font-size="12" fill="#a4b1ce" font-weight="400" text-anchor="end" letter-spacing="0">Updated 2026-12-13 · UTC</text>
 <text x="32" y="104" font-size="15" fill="#a4b1ce" font-weight="400" text-anchor="start" letter-spacing="0">Public activity. A clear view of the work shared on GitHub.</text>
 <text x="32" y="163" font-size="38" fill="#b59bff" font-weight="600" text-anchor="start" letter-spacing="0">5</text>
 <text x="32" y="190" font-size="13" fill="#a4b1ce" font-weight="400" text-anchor="start" letter-spacing="0">Public repositories</text>
@@ -18,58 +18,59 @@
 <path d="M32 282H968" stroke="#8c9ac2" stroke-opacity=".17"/>
 <path d="M32 229H968" stroke="#8c9ac2" stroke-opacity=".17"/>
 <text x="968" y="219" font-size="12" fill="#a4b1ce" font-weight="400" text-anchor="end" letter-spacing="0">Weekly peak · 7</text>
-<rect x="35.276" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-01: 0 contributions</title></rect>
-<rect x="53.996" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-04: 0 contributions</title></rect>
-<rect x="72.716" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-11: 0 contributions</title></rect>
-<rect x="91.436" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-18: 0 contributions</title></rect>
-<rect x="110.156" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-25: 0 contributions</title></rect>
-<rect x="128.876" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-01: 0 contributions</title></rect>
-<rect x="147.596" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-08: 0 contributions</title></rect>
-<rect x="166.316" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-15: 0 contributions</title></rect>
-<rect x="185.036" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-22: 0 contributions</title></rect>
-<rect x="203.756" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-01: 0 contributions</title></rect>
-<rect x="222.476" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-08: 0 contributions</title></rect>
-<rect x="241.196" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-15: 0 contributions</title></rect>
-<rect x="259.916" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-22: 0 contributions</title></rect>
-<rect x="278.636" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-29: 0 contributions</title></rect>
-<rect x="297.356" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-05: 0 contributions</title></rect>
-<rect x="316.076" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-12: 0 contributions</title></rect>
-<rect x="334.796" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-19: 0 contributions</title></rect>
-<rect x="353.516" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-26: 0 contributions</title></rect>
-<rect x="372.236" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-03: 0 contributions</title></rect>
-<rect x="390.956" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-10: 0 contributions</title></rect>
-<rect x="409.676" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-17: 0 contributions</title></rect>
-<rect x="428.396" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-24: 0 contributions</title></rect>
-<rect x="447.116" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-31: 0 contributions</title></rect>
-<rect x="465.836" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-07: 0 contributions</title></rect>
-<rect x="484.556" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-14: 0 contributions</title></rect>
-<rect x="503.276" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-21: 0 contributions</title></rect>
-<rect x="521.996" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-28: 0 contributions</title></rect>
-<rect x="540.716" y="266.857" width="12.168" height="15.143" rx="2" fill="url(#bar)"><title>Week of 2026-07-05: 2 contributions</title></rect>
-<rect x="559.436" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-07-12: 0 contributions</title></rect>
-<rect x="578.156" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-07-19: 0 contributions</title></rect>
-<rect x="596.876" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-07-26: 0 contributions</title></rect>
-<rect x="615.596" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-02: 0 contributions</title></rect>
-<rect x="634.316" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-09: 0 contributions</title></rect>
-<rect x="653.036" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-16: 0 contributions</title></rect>
-<rect x="671.756" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-23: 0 contributions</title></rect>
-<rect x="690.476" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-30: 0 contributions</title></rect>
-<rect x="709.196" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-06: 0 contributions</title></rect>
-<rect x="727.916" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-13: 0 contributions</title></rect>
-<rect x="746.636" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-20: 0 contributions</title></rect>
-<rect x="765.356" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-27: 0 contributions</title></rect>
-<rect x="784.076" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-04: 0 contributions</title></rect>
-<rect x="802.796" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-11: 0 contributions</title></rect>
-<rect x="821.516" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-18: 0 contributions</title></rect>
-<rect x="840.236" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-25: 0 contributions</title></rect>
-<rect x="858.956" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-01: 0 contributions</title></rect>
-<rect x="877.676" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-08: 0 contributions</title></rect>
-<rect x="896.396" y="229.000" width="12.168" height="53.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-15: 7 contributions</title></rect>
-<rect x="915.116" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-22: 0 contributions</title></rect>
-<rect x="933.836" y="236.571" width="12.168" height="45.429" rx="2" fill="url(#bar)"><title>Week of 2026-11-29: 6 contributions</title></rect>
-<rect x="952.556" y="282.000" width="12.168" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-12-06: 0 contributions</title></rect>
+<rect x="35.212" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-01: 0 contributions</title></rect>
+<rect x="53.565" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-04: 0 contributions</title></rect>
+<rect x="71.918" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-11: 0 contributions</title></rect>
+<rect x="90.271" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-18: 0 contributions</title></rect>
+<rect x="108.624" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-01-25: 0 contributions</title></rect>
+<rect x="126.976" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-01: 0 contributions</title></rect>
+<rect x="145.329" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-08: 0 contributions</title></rect>
+<rect x="163.682" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-15: 0 contributions</title></rect>
+<rect x="182.035" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-02-22: 0 contributions</title></rect>
+<rect x="200.388" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-01: 0 contributions</title></rect>
+<rect x="218.741" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-08: 0 contributions</title></rect>
+<rect x="237.094" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-15: 0 contributions</title></rect>
+<rect x="255.447" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-22: 0 contributions</title></rect>
+<rect x="273.800" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-03-29: 0 contributions</title></rect>
+<rect x="292.153" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-05: 0 contributions</title></rect>
+<rect x="310.506" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-12: 0 contributions</title></rect>
+<rect x="328.859" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-19: 0 contributions</title></rect>
+<rect x="347.212" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-04-26: 0 contributions</title></rect>
+<rect x="365.565" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-03: 0 contributions</title></rect>
+<rect x="383.918" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-10: 0 contributions</title></rect>
+<rect x="402.271" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-17: 0 contributions</title></rect>
+<rect x="420.624" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-24: 0 contributions</title></rect>
+<rect x="438.976" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-05-31: 0 contributions</title></rect>
+<rect x="457.329" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-07: 0 contributions</title></rect>
+<rect x="475.682" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-14: 0 contributions</title></rect>
+<rect x="494.035" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-21: 0 contributions</title></rect>
+<rect x="512.388" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-06-28: 0 contributions</title></rect>
+<rect x="530.741" y="266.857" width="11.929" height="15.143" rx="2" fill="url(#bar)"><title>Week of 2026-07-05: 2 contributions</title></rect>
+<rect x="549.094" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-07-12: 0 contributions</title></rect>
+<rect x="567.447" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-07-19: 0 contributions</title></rect>
+<rect x="585.800" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-07-26: 0 contributions</title></rect>
+<rect x="604.153" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-02: 0 contributions</title></rect>
+<rect x="622.506" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-09: 0 contributions</title></rect>
+<rect x="640.859" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-16: 0 contributions</title></rect>
+<rect x="659.212" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-23: 0 contributions</title></rect>
+<rect x="677.565" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-08-30: 0 contributions</title></rect>
+<rect x="695.918" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-06: 0 contributions</title></rect>
+<rect x="714.271" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-13: 0 contributions</title></rect>
+<rect x="732.624" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-20: 0 contributions</title></rect>
+<rect x="750.976" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-09-27: 0 contributions</title></rect>
+<rect x="769.329" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-04: 0 contributions</title></rect>
+<rect x="787.682" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-11: 0 contributions</title></rect>
+<rect x="806.035" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-18: 0 contributions</title></rect>
+<rect x="824.388" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-10-25: 0 contributions</title></rect>
+<rect x="842.741" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-01: 0 contributions</title></rect>
+<rect x="861.094" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-08: 0 contributions</title></rect>
+<rect x="879.447" y="229.000" width="11.929" height="53.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-15: 7 contributions</title></rect>
+<rect x="897.800" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-11-22: 0 contributions</title></rect>
+<rect x="916.153" y="236.571" width="11.929" height="45.429" rx="2" fill="url(#bar)"><title>Week of 2026-11-29: 6 contributions</title></rect>
+<rect x="934.506" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-12-06: 0 contributions</title></rect>
+<rect x="952.859" y="282.000" width="11.929" height="0.000" rx="2" fill="url(#bar)"><title>Week of 2026-12-13: 0 contributions</title></rect>
 <text x="32" y="308" font-size="12" fill="#7282a4" font-weight="400" text-anchor="start" letter-spacing="0">Jan 1, 2026</text>
-<text x="968" y="308" font-size="12" fill="#7282a4" font-weight="400" text-anchor="end" letter-spacing="0">2026-12-12</text>
+<text x="968" y="308" font-size="12" fill="#7282a4" font-weight="400" text-anchor="end" letter-spacing="0">2026-12-13</text>
 <rect x="1" y="351" width="488" height="276" rx="20" fill="url(#panel)" stroke="#8c9ac2" stroke-opacity="0.22"/>
 <text x="26" y="388" font-size="21" fill="#eef2ff" font-weight="600" text-anchor="start" letter-spacing="0">Public code languages</text>
 <text x="26" y="415" font-size="13" fill="#a4b1ce" font-weight="400" text-anchor="start" letter-spacing="0">Share of code bytes · non-fork repositories</text>
